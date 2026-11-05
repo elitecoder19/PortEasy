@@ -1,0 +1,16 @@
+﻿[
+  {
+    "name": "EXAMPLE_PDF_SOURCE",
+    "type": "pdf",
+    "enabled": false,
+    "interval_hours": 3,
+    "path": "pdfs/example_schedule.pdf"
+  },
+  {
+    "name": "EXAMPLE_WEB_SOURCE",
+    "type": "web",
+    "enabled": false,
+    "interval_hours": 1,
+    "url": "https://example.invalid/schedule"
+  }
+]

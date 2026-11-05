@@ -1,0 +1,13 @@
+# Python dependencies for PortEasy and its current GUI/test utilities.
+# Recommended on Windows: 64-bit Python 3.12.
+beautifulsoup4>=4.12,<5
+camelot-py>=2.0,<3
+certifi>=2024.2.2
+html5lib>=1.1,<2
+lxml>=5,<7
+openpyxl>=3.1,<4
+pandas>=2.2,<4
+playwright>=1.50,<2
+PySide6==6.12.0
+requests>=2.32,<3
+urllib3>=2.2,<3

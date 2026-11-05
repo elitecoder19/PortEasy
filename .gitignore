@@ -1,0 +1,36 @@
+﻿# Python environments and generated files
+.venv/
+.venv*/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyd
+build/
+dist/
+*.spec
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+cloud/service_account.json
+**/service_account*.json
+config.json
+sources.json
+scheduler/last_run.json
+
+# Operational and customer data
+excel/*.xlsx
+excel/*.xls
+excel/*.xlsm
+pdfs/
+downloads/
+logs/
+backups/
+*.log
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
