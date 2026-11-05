@@ -1,7 +1,10 @@
-﻿# PortEasy
+# PortEasy
 
 PortEasy automates vessel schedule extraction and updates a local Excel workbook. It includes a Windows GUI and scheduled execution support.
 
+## About
+
+PortEasy is a Windows desktop tool for collecting vessel schedule information from configured PDF and web sources, then updating a local Excel workbook. The GUI lets users manage schedule sources and open the workbook. A Windows scheduled task can run due updates automatically.
 ## Privacy and required local data
 
 This repository intentionally excludes credentials, customer workbooks, downloaded schedules, logs, backups, and populated source configuration. Do not commit those files. The Windows installer build expects local `config.json`, `sources.json`, `excel/Master_Port_Data.xlsx`, and any PDFs referenced by `sources.json`; obtain or create those files separately and confirm you are authorized to use them before building or sharing an installer.
